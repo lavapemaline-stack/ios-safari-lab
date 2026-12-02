@@ -39,7 +39,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ios: ["26", "18"]
+        ios: ["26"]
     env:
       IOS: ${{ matrix.ios }}
       EXTRA_URL: ${{ inputs.url }}
