@@ -1,0 +1,8 @@
+{
+  "name": "ios-safari-lab",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "webdriverio": "^9.0.0"
+  }
+}

@@ -1,0 +1,109 @@
+name: iphone-safari
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Page publique supplémentaire à observer (facultatif, adresse complète https://...)"
+        required: false
+        default: ""
+      device:
+        description: "Modèle de simulateur préféré"
+        required: false
+        default: "iPhone 16"
+      fix_css:
+        description: "CSS injecté après chargement pour l'essai de correctif (facultatif, sinon celui par défaut)"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+    paths-ignore:
+      - "results/**"
+      - "**.md"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: iphone-safari
+  cancel-in-progress: false
+
+jobs:
+  safari:
+    runs-on: macos-15
+    timeout-minutes: 40
+    env:
+      EXTRA_URL: ${{ inputs.url }}
+      DEVICE: ${{ inputs.device }}
+      FIX_CSS: ${{ inputs.fix_css }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Dossier de résultats
+        run: |
+          STAMP=$(date -u +%Y-%m-%dT%H-%M-%SZ)
+          echo "STAMP=$STAMP" >> "$GITHUB_ENV"
+          echo "OUT=$GITHUB_WORKSPACE/results/$STAMP" >> "$GITHUB_ENV"
+          mkdir -p "results/$STAMP"
+
+      - name: Inventaire Xcode et simulateurs
+        run: |
+          {
+            echo "== inventaire $(date -u +%H:%M:%S)"
+            sw_vers; xcodebuild -version
+            xcrun simctl list runtimes
+            xcrun simctl list devices available | grep -i iphone
+          } 2>&1 | tee -a "$OUT/log.txt"
+
+      - name: Installation Appium + XCUITest + WebdriverIO
+        run: |
+          {
+            echo "== installation $(date -u +%H:%M:%S)"
+            npm install -g appium@3 --no-audit --no-fund
+            appium --version
+            appium driver install xcuitest
+            appium driver list --installed
+            cd lab && npm install --no-audit --no-fund
+          } 2>&1 | tail -n 40 | tee -a "$OUT/log.txt"
+
+      - name: Essai Safari iOS
+        timeout-minutes: 32
+        run: |
+          echo "== appium $(date -u +%H:%M:%S)" | tee -a "$OUT/log.txt"
+          appium --address 127.0.0.1 --port 4723 --log-no-colors --log-timestamp --log "$OUT/appium.log" > /dev/null 2>&1 &
+          node lab/run.mjs 2>&1 | tee -a "$OUT/log.txt"
+          exit ${PIPESTATUS[0]}
+
+      - name: Réduction des fichiers
+        if: always()
+        run: |
+          cd "$OUT" || exit 0
+          if [ -f appium.log ]; then
+            grep -iE "error|fail|wda|xcodebuild|webdriveragent" appium.log | tail -n 150 > appium-extrait.txt || true
+            tail -n 150 appium.log >> appium-extrait.txt
+            rm -f appium.log
+          fi
+          for f in *.png; do [ -f "$f" ] && sips -Z 1000 "$f" > /dev/null 2>&1; done
+          for f in *.mp4; do
+            [ -f "$f" ] || continue
+            s=$(stat -f%z "$f")
+            if [ "$s" -gt 20000000 ]; then echo "video $f trop lourde ($s octets), retirée" >> log.txt; rm -f "$f"; fi
+          done
+          ls -la >> log.txt
+          du -sh . >> log.txt
+
+      - name: Publication des résultats dans le dépôt
+        if: always()
+        run: |
+          git config user.name "Claude Bob"
+          git config user.email "noreply@anthropic.com"
+          git add results
+          git commit -m "Résultats Safari iOS $STAMP [skip ci]" || exit 0
+          for i in 1 2 3; do
+            git pull --rebase && git push && break
+            sleep 5
+          done
