@@ -15,6 +15,10 @@ on:
         description: "CSS injecté après chargement pour l'essai de correctif (facultatif, sinon celui par défaut)"
         required: false
         default: ""
+      fix_js:
+        description: "JavaScript de correctif injecté avant l'essai clavier (facultatif)"
+        required: false
+        default: ""
   push:
     branches: [main]
     paths-ignore:
@@ -32,10 +36,16 @@ jobs:
   safari:
     runs-on: macos-15
     timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        ios: ["26", "18"]
     env:
+      IOS: ${{ matrix.ios }}
       EXTRA_URL: ${{ inputs.url }}
       DEVICE: ${{ inputs.device }}
       FIX_CSS: ${{ inputs.fix_css }}
+      FIX_JS: ${{ inputs.fix_js }}
     steps:
       - uses: actions/checkout@v4
 
@@ -45,7 +55,7 @@ jobs:
 
       - name: Dossier de résultats
         run: |
-          STAMP=$(date -u +%Y-%m-%dT%H-%M-%SZ)
+          STAMP=$(date -u +%Y-%m-%dT%H-%M-%SZ)-ios$IOS
           echo "STAMP=$STAMP" >> "$GITHUB_ENV"
           echo "OUT=$GITHUB_WORKSPACE/results/$STAMP" >> "$GITHUB_ENV"
           mkdir -p "results/$STAMP"
@@ -54,7 +64,7 @@ jobs:
         run: |
           {
             ls -d /Applications/Xcode*.app
-            X=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+            X=""; if [ "$IOS" = "26" ]; then X=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1); fi
             if [ -n "$X" ]; then sudo xcode-select -s "$X"; echo "Xcode choisi : $X"; fi
             echo "== inventaire $(date -u +%H:%M:%S)"
             sw_vers; xcodebuild -version

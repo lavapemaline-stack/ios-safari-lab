@@ -27,6 +27,8 @@ function choisirAppareil() {
   const rts = Object.keys(j.devices).filter((k) => /iOS-\d+/.test(k)).map((k) => {
     const m = k.match(/iOS-(\d+)-(\d+)/); return { k, v: m ? +m[1] * 100 + +m[2] : 0, ver: m ? `${m[1]}.${m[2]}` : '?' };
   }).sort((a, b) => b.v - a.v).filter((r) => { const m = SDK.match(/(\d+)\.(\d+)/); return !m || r.v <= +m[1] * 100 + +m[2]; });
+  const IOSM = (process.env.IOS || '').trim();
+  if (IOSM) { const f = rts.filter((r) => r.ver.startsWith(IOSM + '.')); if (f.length) rts.splice(0, rts.length, ...f); }
   for (const nom of [DEVICE, 'iPhone 16', 'iPhone 15', 'iPhone 14']) {
     for (const rt of rts) { const d = j.devices[rt.k].find((x) => x.name === nom); if (d) return { nom, udid: d.udid, ios: rt.ver }; }
   }
@@ -69,9 +71,10 @@ var details=function(){var b=banniere(),out={anc:[],scrollers:[],lsSupport:(wind
 var installer=function(){if(window.__lvmS)return 'deja';window.__lvmS=[];window.__lvmLS=[];var t0=performance.now();
   try{new PerformanceObserver(function(l){l.getEntries().forEach(function(e){window.__lvmLS.push({t:Math.round(e.startTime),v:+e.value.toFixed(4)})})}).observe({type:'layout-shift',buffered:true})}catch(e){window.__lvmLS.push({err:String(e).slice(0,80)})}
   var f=function(){var b=banniere(),x=express(),m=mail(),v=window.visualViewport;var rb=b&&b.getBoundingClientRect(),rx=x&&x.getBoundingClientRect(),rm=m&&m.getBoundingClientRect();
-   if(window.__lvmS.length<5000)window.__lvmS.push([Math.round(performance.now()),Math.round(scrollY),v?+v.offsetTop.toFixed(1):null,v?+v.scale.toFixed(3):null,rb?+rb.top.toFixed(1):null,rb?+rb.height.toFixed(1):null,rx?+rx.top.toFixed(1):null,rx?+rx.height.toFixed(1):null,rm?+rm.top.toFixed(1):null,innerHeight,v?+v.height.toFixed(1):null]);
+   if(window.__lvmS.length<5000)window.__lvmS.push([Math.round(performance.now()),Math.round(scrollY),v?+v.offsetTop.toFixed(1):null,v?+v.scale.toFixed(3):null,rb?+rb.top.toFixed(1):null,rb?+rb.height.toFixed(1):null,rx?+rx.top.toFixed(1):null,rx?+rx.height.toFixed(1):null,rm?+rm.top.toFixed(1):null,innerHeight,v?+v.height.toFixed(1):null,(function(){var z=document.querySelector('.sMImz1n');return z?Math.round(z.scrollTop):null})(),document.activeElement?document.activeElement.tagName:null]);
    requestAnimationFrame(f)};requestAnimationFrame(f);return 'ok'};
-var lire=function(){var s=window.__lvmS||[];window.__lvmS=window.__lvmS?[]:undefined;return {cols:'t,scrollY,vvOffsetTop,vvScale,banTop,banH,expTop,expH,mailTop,innerH,vvH',s:s,ls:window.__lvmLS||[]}};
+var paiements=function(){return {origin:performance.timeOrigin,nav:(performance.getEntriesByType('navigation')[0]||{}).name,res:performance.getEntriesByType('resource').filter(function(e){return /paypal|apple|google|pay\\.|payments|express|cashier/i.test(e.name)}).slice(0,25).map(function(e){return [Math.round(e.startTime),Math.round(e.responseEnd),e.name.slice(0,90)]})}};
+var lire=function(){var s=window.__lvmS||[];window.__lvmS=window.__lvmS?[]:undefined;return {cols:'t,scrollY,vvOffsetTop,vvScale,banTop,banH,expTop,expH,mailTop,innerH,vvH,innerScrollTop,active',s:s,ls:window.__lvmLS||[]}};
 `;
 let B;
 const js = async (corps) => { try { return await B.execute(H + corps); } catch (e) { return { err: String(e.message || e).slice(0, 200) }; } };
@@ -86,14 +89,14 @@ async function ctxWeb() {
 async function ctxNatif() { try { await B.switchAppiumContext('NATIVE_APP'); } catch (e) { await B.switchContext('NATIVE_APP'); } }
 
 // Balayage tactile réel (W3C touch) dans le contexte natif. sens 'haut' = le doigt monte (la page descend).
-async function balayer(nom, sens, dureeMs) {
+async function balayer(nom, sens, dureeMs, zone = [0.72, 0.32]) {
   const res = { nom, sens, dureeMs };
   await js('installer();lire();return 1');
   const shots = [];
   try {
     await ctxNatif();
     const { width: W, height: Ht } = await B.getWindowSize();
-    const x = Math.round(W * 0.85); const yA = Math.round(Ht * 0.72); const yB = Math.round(Ht * 0.32);
+    const x = Math.round(W * 0.85); const yA = Math.round(Ht * zone[0]); const yB = Math.round(Ht * zone[1]);
     const [y0, y1] = sens === 'haut' ? [yA, yB] : [yB, yA];
     res.ecran = { W, H: Ht, x, y0, y1 };
     for (const d of [150, 500, 1100, 2200]) shots.push(sleep(d).then(() => capture(`${nom}-${String(d).padStart(4, '0')}ms`)));
@@ -151,7 +154,7 @@ try {
       platformName: 'iOS', browserName: 'Safari', 'appium:automationName': 'XCUITest', 'appium:udid': UDID,
       'appium:platformVersion': app.ios, 'appium:deviceName': app.nom, 'appium:newCommandTimeout': 900,
       'appium:wdaLaunchTimeout': 900000, 'appium:wdaConnectionTimeout': 900000, 'appium:safariIgnoreFraudWarning': true,
-      'appium:webviewConnectTimeout': 60000, 'appium:isHeadless': true, 'appium:simulatorStartupTimeout': 600000,
+      'appium:webviewConnectTimeout': 60000, 'appium:isHeadless': true, 'appium:pageLoadStrategy': 'none', 'appium:simulatorStartupTimeout': 600000,
     },
   });
   try { await B.setTimeout({ script: 15000, pageLoad: 60000 }); } catch (e) {}
@@ -162,7 +165,8 @@ try {
     await aller('/', 6000);
     await js("try{localStorage.setItem('lvm_age_ok','1');localStorage.setItem('lvm_age_verified_v3','1')}catch(e){};return 1");
     await aller('/', 8000);
-    await capture('accueil'); return { probe: await js('return probe()') };
+    await capture('accueil'); const p = await js('return probe()');
+    const chauffe = await balayer('accueil-chauffe', 'haut', 140); return { probe: p, chauffe: chauffe.resume };
   });
 
   await etape('produit', async () => {
@@ -186,22 +190,20 @@ try {
 
   await etape('caisse_chargement', async () => {
     const stop = video('caisse-chargement');
-    await sleep(800);
-    const clic = await js(`var c=[].slice.call(document.querySelectorAll('button,a,[role="button"]')).filter(function(e){var t=(e.innerText||'').trim();var r=e.getBoundingClientRect();return r.width>0&&/(passer.*(commande|caisse)|^commander|paiement s[ée]curis|checkout)/i.test(t+' '+(e.getAttribute('data-hook')||''))&&!/paypal|apple|google/i.test(t)});
-      c.sort(function(a,b){return (/checkout/i.test(b.getAttribute('data-hook')||'')?1:0)-(/checkout/i.test(a.getAttribute('data-hook')||'')?1:0)});
-      var info=c.map(function(e){return (e.innerText||'').trim().slice(0,30)+' | '+(e.getAttribute('data-hook')||'')});if(!c.length)return {info:info,clic:false};c[0].click();return {info:info,clic:true}`);
-    const t0 = Date.now();
-    const shots = [0, 500, 1000, 1500, 2000, 3000, 5000, 8000].map((d) => sleep(d).then(() => capture(`caisse-t${String(d).padStart(4, '0')}ms`)));
-    const frise = [];
-    while (Date.now() - t0 < 11000) {
+    const tv = Date.now(); await sleep(2500);
+    const clic = await js(`var c=[].slice.call(document.querySelectorAll('[data-hook="CheckoutButtonDataHook.button"]')).filter(function(e){return e.getBoundingClientRect().width>0});if(!c.length)return {clic:false};c[0].click();return {clic:true,n:c.length}`);
+    const t0 = Date.now(); const clicVideoMs = t0 - tv;
+    const frise = []; let arrivee = null;
+    while (Date.now() - t0 < 30000) {
       const p = await js('installer();return probe()');
-      frise.push({ ms: Date.now() - t0, p });
-      await sleep(250);
+      const ms = Date.now() - t0; frise.push({ ms, p });
+      if (!arrivee && p && /^\/checkout/.test(p.u || '')) arrivee = ms;
+      if (arrivee && ms - arrivee > 16000) break;
+      await sleep(150);
     }
-    const caps = await Promise.all(shots);
-    await sleep(3000); await stop();
+    await sleep(1500); await stop();
     const L = await js('return lire()');
-    return { clic, captures: caps, frise, echantillons: L && L.s ? L.s.filter((_, i) => i % 2 === 0).slice(0, 700) : L, cols: L && L.cols, layoutShift: L && L.ls };
+    return { clic, clicVideoMs, arrivee, frise, paiements: await js('return paiements()'), echantillons: L && L.s ? L.s.slice(0, 1500) : L, cols: L && L.cols };
   });
 
   await etape('caisse_details', async () => {
@@ -216,29 +218,46 @@ try {
 
   R.defilement = [];
   await etape('caisse_defilement', async () => {
-    const stop = video('caisse-defilement');
-    for (const [n, s, d] of [['lent-haut', 'haut', 1400], ['lent-bas', 'bas', 1400], ['rapide-haut', 'haut', 140], ['rapide-haut2', 'haut', 140], ['rapide-bas', 'bas', 140], ['rapide-bas2', 'bas', 140]]) {
-      if (!temps()) break;
-      R.defilement.push(await balayer('caisse-' + n, s, d)); save();
-    }
-    await stop();
+    for (const [n, s2, d] of [['rapide-haut', 'haut', 140], ['rapide-bas', 'bas', 140]]) R.defilement.push(await balayer('caisse-' + n, s2, d));
     return { n: R.defilement.length };
   });
 
-  R.correctif = [];
-  await etape('caisse_correctif', async () => {
-    const inj = await js(`var s=document.createElement('style');s.id='lvm-essai-correctif';s.textContent=${JSON.stringify(FIX_CSS)};document.head.appendChild(s);return getComputedStyle(document.getElementById('lvm-mineurs')||document.body).transform`);
-    await sleep(1000); await capture('correctif-pose');
-    const stop = video('caisse-correctif');
-    for (const [n, s, d] of [['lent-haut', 'haut', 1400], ['rapide-haut', 'haut', 140], ['rapide-bas', 'bas', 140], ['rapide-bas2', 'bas', 140]]) {
-      if (!temps()) break;
-      R.correctif.push(await balayer('correctif-' + n, s, d)); save();
-    }
+  // Clavier : appui réel sur le champ e-mail (rien n'est saisi), mesures, puis même chose avec le correctif visualViewport.
+  const FIX_JS = (process.env.FIX_JS || '').trim() || "(function(){var b=document.getElementById('lvm-mineurs'),v=window.visualViewport;if(!b||!v||window.__lvmFix)return 'absent';window.__lvmFix=1;var f=function(){b.style.transform='translateY('+Math.max(0,v.offsetTop)+'px)'};v.addEventListener('scroll',f);v.addEventListener('resize',f);f();return 'pose'})()";
+  async function clavier(nom) {
+    const r = { nom };
+    r.avant = await js("var m=mail();if(m)m.scrollIntoView({block:'center'});installer();lire();return probe()");
+    await sleep(1200);
+    const stop = video(nom);
+    await sleep(1000);
+    try {
+      await ctxNatif();
+      let el = await B.$(`-ios predicate string:type == 'XCUIElementTypeTextField' AND (label CONTAINS[c] 'mail' OR placeholderValue CONTAINS[c] 'mail' OR value CONTAINS[c] 'mail')`);
+      if (!(await el.isExisting())) el = await B.$('(//XCUIElementTypeWebView//XCUIElementTypeTextField)[1]');
+      r.champ = await el.getAttribute('label').catch(() => '?');
+      await el.click(); r.tap = 'ok';
+    } catch (e) { r.tapErr = String(e.message).slice(0, 200); }
+    await sleep(2500);
+    await ctxWeb();
+    r.ouvert = await js('return probe()');
+    r.actif = await js('return document.activeElement&&(document.activeElement.type||document.activeElement.tagName)');
+    await capture(nom + '-clavier');
+    r.balayage = await balayer(nom + '-clavier-rapide-haut', 'haut', 140, [0.45, 0.2]);
+    r.apresBalayage = await js('return probe()');
+    await capture(nom + '-clavier-apres-balayage');
+    await js('if(document.activeElement)document.activeElement.blur();return 1');
+    await sleep(2000); r.ferme = await js('return probe()');
     await stop();
-    return { css: FIX_CSS, inj, details: await js('return details()') };
+    const L = await js('return lire()'); r.echantillons = L && L.s ? L.s.filter((_, i) => i % 2 === 0).slice(0, 600) : L;
+    return r;
+  }
+  await etape('clavier_actuel', () => clavier('clavier-actuel'));
+  await etape('clavier_correctif', async () => {
+    const inj = await js('return ' + FIX_JS);
+    const r = await clavier('clavier-correctif'); r.inj = inj; r.fixJs = FIX_JS; return r;
   });
 
-  const autres = [['autre_produit', PRODUIT], ['autre_accueil', '/']];
+  const autres = [];
   if (EXTRA) autres.unshift(['autre_url', EXTRA]);
   for (const [nom, u] of autres) {
     await etape(nom, async () => {
