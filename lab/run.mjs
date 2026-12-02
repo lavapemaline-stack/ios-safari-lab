@@ -21,11 +21,12 @@ const save = () => writeFileSync(`${OUT}/resultats.json`, JSON.stringify(R, null
 const temps = () => Date.now() < LIMITE;
 
 // ---------- simulateur ----------
+let SDK = ''; try { SDK = execSync('xcrun --sdk iphonesimulator --show-sdk-version').toString().trim(); } catch (e) {}
 function choisirAppareil() {
   const j = JSON.parse(execSync('xcrun simctl list devices available -j').toString());
   const rts = Object.keys(j.devices).filter((k) => /iOS-\d+/.test(k)).map((k) => {
     const m = k.match(/iOS-(\d+)-(\d+)/); return { k, v: m ? +m[1] * 100 + +m[2] : 0, ver: m ? `${m[1]}.${m[2]}` : '?' };
-  }).sort((a, b) => b.v - a.v);
+  }).sort((a, b) => b.v - a.v).filter((r) => { const m = SDK.match(/(\d+)\.(\d+)/); return !m || r.v <= +m[1] * 100 + +m[2]; });
   for (const nom of [DEVICE, 'iPhone 16', 'iPhone 15', 'iPhone 14']) {
     for (const rt of rts) { const d = j.devices[rt.k].find((x) => x.name === nom); if (d) return { nom, udid: d.udid, ios: rt.ver }; }
   }
@@ -139,7 +140,7 @@ async function etape(nom, fn) {
 
 // ---------- déroulé ----------
 try {
-  const app = choisirAppareil(); UDID = app.udid; R.appareil = app; log('appareil', JSON.stringify(app));
+  const app = choisirAppareil(); UDID = app.udid; app.sdk = SDK; R.appareil = app; log('appareil', JSON.stringify(app));
   try { execSync(`xcrun simctl boot ${UDID}`, { stdio: 'ignore' }); } catch (e) {}
   execSync(`xcrun simctl bootstatus ${UDID} -b`, { stdio: 'ignore', timeout: 600000 });
   log('simulateur démarré');
@@ -150,7 +151,7 @@ try {
       platformName: 'iOS', browserName: 'Safari', 'appium:automationName': 'XCUITest', 'appium:udid': UDID,
       'appium:platformVersion': app.ios, 'appium:deviceName': app.nom, 'appium:newCommandTimeout': 900,
       'appium:wdaLaunchTimeout': 900000, 'appium:wdaConnectionTimeout': 900000, 'appium:safariIgnoreFraudWarning': true,
-      'appium:webviewConnectTimeout': 60000,
+      'appium:webviewConnectTimeout': 60000, 'appium:isHeadless': true, 'appium:simulatorStartupTimeout': 600000,
     },
   });
   try { await B.setTimeout({ script: 15000, pageLoad: 60000 }); } catch (e) {}
