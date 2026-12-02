@@ -1,0 +1,219 @@
+/Applications/Xcode_16.0.0.app
+/Applications/Xcode_16.0.app
+/Applications/Xcode_16.1.0.app
+/Applications/Xcode_16.1.app
+/Applications/Xcode_16.2.0.app
+/Applications/Xcode_16.2.app
+/Applications/Xcode_16.3.0.app
+/Applications/Xcode_16.3.app
+/Applications/Xcode_16.4.0.app
+/Applications/Xcode_16.4.app
+/Applications/Xcode_16.app
+/Applications/Xcode_26.0.1.app
+/Applications/Xcode_26.0.app
+/Applications/Xcode_26.1.1.app
+/Applications/Xcode_26.1.app
+/Applications/Xcode_26.2.0.app
+/Applications/Xcode_26.2.app
+/Applications/Xcode_26.3.0.app
+/Applications/Xcode_26.3.app
+/Applications/Xcode.app
+Xcode choisi : /Applications/Xcode_26.3.0.app
+== inventaire 12:53:48
+ProductName:		macOS
+ProductVersion:		15.8.2
+BuildVersion:		24H232
+Xcode 26.3
+Build version 17C529
+== Runtimes ==
+iOS 18.5 (18.5 - 22F77) - com.apple.CoreSimulator.SimRuntime.iOS-18-5
+iOS 18.6 (18.6 - 22G86) - com.apple.CoreSimulator.SimRuntime.iOS-18-6
+iOS 26.0 (26.0.1 - 23A8464) - com.apple.CoreSimulator.SimRuntime.iOS-26-0
+iOS 26.1 (26.1 - 23B86) - com.apple.CoreSimulator.SimRuntime.iOS-26-1
+iOS 26.2 (26.2 - 23C54) - com.apple.CoreSimulator.SimRuntime.iOS-26-2
+tvOS 18.5 (18.5 - 22L572) - com.apple.CoreSimulator.SimRuntime.tvOS-18-5
+tvOS 26.1 (26.1 - 23J579) - com.apple.CoreSimulator.SimRuntime.tvOS-26-1
+tvOS 26.2 (26.2 - 23K51) - com.apple.CoreSimulator.SimRuntime.tvOS-26-2
+watchOS 11.5 (11.5 - 22T572) - com.apple.CoreSimulator.SimRuntime.watchOS-11-5
+watchOS 26.1 (26.1 - 23S36) - com.apple.CoreSimulator.SimRuntime.watchOS-26-1
+watchOS 26.2 (26.2 - 23S303) - com.apple.CoreSimulator.SimRuntime.watchOS-26-2
+visionOS 2.3 (2.3 - 22N895) - com.apple.CoreSimulator.SimRuntime.xrOS-2-3
+visionOS 2.4 (2.4 - 22O237) - com.apple.CoreSimulator.SimRuntime.xrOS-2-4
+visionOS 2.5 (2.5 - 22O473) - com.apple.CoreSimulator.SimRuntime.xrOS-2-5
+visionOS 26.1 (26.1 - 23N47) - com.apple.CoreSimulator.SimRuntime.xrOS-26-1
+visionOS 26.2 (26.2 - 23N301) - com.apple.CoreSimulator.SimRuntime.xrOS-26-2
+    iPhone 16 Pro (0C95D7BB-B55C-4EE0-ACB9-8616BB736183) (Shutdown) 
+    iPhone 16 Pro Max (A0B108A0-F23E-4C6A-85E2-D023C832F0D2) (Shutdown) 
+    iPhone 16e (B2178D2A-3501-491D-9110-87AF6AAEB69B) (Shutdown) 
+    iPhone 16 (E60E0F56-3267-4D04-A12E-6645AD9F21FC) (Shutdown) 
+    iPhone 16 Plus (78191A4E-2972-4330-B231-2B3A23EF11C6) (Shutdown) 
+    iPhone SE (3rd generation) (C59E15B8-453D-41C9-920C-F7243CE13AD7) (Shutdown) 
+    iPhone 16 Pro (8B3A7E70-F8D8-4B70-BE38-9A8CF246C44B) (Shutdown) 
+    iPhone 16 Pro Max (D8F824F6-9B2F-4B6D-8FD5-DC6C38403570) (Shutdown) 
+    iPhone 16e (F526E3EE-23B1-47AC-ACCF-2DC09C8CE86C) (Shutdown) 
+    iPhone 16 (BEC21AC1-C5D2-4D3D-9E2D-4CE9FAC98ED2) (Shutdown) 
+    iPhone 16 Plus (985BA952-F5AE-4AC2-BDDB-D0E704C0AB3C) (Shutdown) 
+    iPhone SE (3rd generation) (2816AFA0-03A5-4B98-AE3E-D0601D6DF9CF) (Shutdown) 
+    iPhone 17 Pro (DABFC2CD-4A35-4ECA-B5ED-C2C2289034AF) (Shutdown) 
+    iPhone 17 Pro Max (4A6D9F77-7F5C-4DA0-A0F0-57798F2F61DE) (Shutdown) 
+    iPhone Air (650C2EF2-7A8C-4247-9557-C23B3E512624) (Shutdown) 
+    iPhone 17 (FC8E814A-F1EB-431A-8DDB-7C312184219F) (Shutdown) 
+    iPhone 16 Pro (DB264CB5-D349-4FB0-8D76-3CBF16325CE5) (Shutdown) 
+    iPhone 16 Pro Max (6E0F5880-F207-48DF-BA6D-E8204198DB96) (Shutdown) 
+    iPhone 16e (D1FDCB00-A98E-438F-8E78-5880B9F3DF6C) (Shutdown) 
+    iPhone 16 (17C62993-819D-4BAF-A012-D9C32873EB99) (Shutdown) 
+    iPhone 16 Plus (7681CFDA-D5D8-4695-A011-5159B5008DB9) (Shutdown) 
+    iPhone SE (3rd generation) (65557469-BFFB-4057-8853-5A491E10119E) (Shutdown) 
+    iPhone 17 Pro (DD54E28E-BC71-41CB-A549-04CDAB878B70) (Shutdown) 
+    iPhone 17 Pro Max (062AF743-100D-4D25-8A9A-94B7B61EFDBF) (Shutdown) 
+    iPhone Air (ABA0A154-387F-4749-A85D-EB73C83E4AA1) (Shutdown) 
+    iPhone 17 (12E58C3A-BC51-4515-9151-6D183D306F39) (Shutdown) 
+    iPhone 16 Pro (A8DD0102-BEA4-4D27-92E3-8693278AD3A3) (Shutdown) 
+    iPhone 16 Pro Max (0BF513B9-6855-4C8A-883A-5AA38A6AF9F9) (Shutdown) 
+    iPhone 16e (E0F3B901-3829-4982-8134-0E115100A2E2) (Shutdown) 
+    iPhone 16 (EBE21796-B48F-403F-B643-5FC5FC086549) (Shutdown) 
+    iPhone 16 Plus (66E21D18-37E7-4418-B5DC-239B2662833A) (Shutdown) 
+    iPhone SE (3rd generation) (8888F546-0AEC-4A8A-8538-BBB866D0F08A) (Shutdown) 
+    iPhone 17 Pro (40A21894-B2EA-46E8-86C3-96B6C28B749F) (Shutdown) 
+    iPhone 17 Pro Max (85B533C6-5D15-486A-BF97-1163A179744D) (Shutdown) 
+    iPhone Air (B360A9E5-054B-4216-9F0C-917BD53752FA) (Shutdown) 
+    iPhone 17 (CC50B935-E88F-4236-845E-A9A369409D57) (Shutdown) 
+    iPhone 16 Pro (7E7A621B-1D27-402C-8395-9E86FC5A14FA) (Shutdown) 
+    iPhone 16 Pro Max (383AFE6B-0670-4FE2-A83A-052AC9C5C34A) (Shutdown) 
+    iPhone 16e (D29C2212-332C-43C6-9AD2-286FFED853EB) (Shutdown) 
+    iPhone 16 (899104D2-8090-4D2F-A437-AB864F9B322B) (Shutdown) 
+    iPhone 16 Plus (8B057C87-F5F8-45AE-AC40-0E47E784D3D4) (Shutdown) 
+    iPhone SE (3rd generation) (1A85B48F-CECD-47A0-955A-506ACA3DE106) (Shutdown) 
+== installation 12:54:16
+
+added 300 packages in 12s
+3.9.1
+- Checking if 'appium-xcuitest-driver' is compatible
+⚠ The latest version of 'appium-xcuitest-driver' cannot be installed because the server version it requires (^4.0.0) does not meet the currently installed one (3.9.1). Will look for an older, compatible version of 'appium-xcuitest-driver'.
+✔ Checking if 'appium-xcuitest-driver' is compatible
+- Looking for latest compatible version of 'appium-xcuitest-driver'
+✔ Looking for latest compatible version of 'appium-xcuitest-driver'
+ℹ Found version 12.22.8 as the latest compatible version of 'appium-xcuitest-driver'
+- Installing 'xcuitest@12.22.8'
+✔ Installing 'xcuitest@12.22.8'
+- Validating 'xcuitest@12.22.8'
+✔ Validating 'xcuitest@12.22.8'
+ℹ Driver xcuitest@12.22.8 successfully installed
+- automationName: XCUITest
+- platformNames: ["iOS","tvOS","watchOS"]
+- Listing installed drivers (rerun with --verbose for more info)
+✔ Listing installed drivers (rerun with --verbose for more info)
+- xcuitest@12.22.8 [installed (npm)]
+npm warn deprecated whatwg-encoding@3.1.1: Use @exodus/bytes instead for a more spec-conformant and faster implementation
+npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+
+added 239 packages in 6s
+== appium 12:54:46
+[5.1s] appareil {"nom":"iPhone 16","udid":"899104D2-8090-4D2F-A437-AB864F9B322B","ios":"26.2","sdk":"26.2"}
+[110.6s] simulateur démarré
+[547.8s] session Safari ouverte
+[547.9s] >> accueil
+[619.2s] >> produit
+[645.2s] >> panier
+[681.5s] >> caisse_chargement
+[729.8s] >> caisse_details
+[746.5s] >> caisse_defilement
+[756.8s] balayage caisse-lent-haut w3c-touch {"n":501,"scrollY":[0,0],"vvOffsetTop":[0,0],"vvScale":[1.228,1.228],"banTop":[0,0],"banH":[71,71],"innerH":[566,566],"vvH":[566,566]}
+[765.4s] balayage caisse-lent-bas w3c-touch {"n":350,"scrollY":[0,0],"vvOffsetTop":[0,0],"vvScale":[1.228,1.228],"banTop":[0,0],"banH":[71,71],"innerH":[460,566],"vvH":[566,566]}
+[779.9s] balayage caisse-rapide-haut w3c-touch {"n":840,"scrollY":[0,0],"vvOffsetTop":[0,0],"vvScale":[1.228,1.228],"banTop":[0,0],"banH":[71,71],"innerH":[566,566],"vvH":[566,566]}
+[792.1s] balayage caisse-rapide-haut2 w3c-touch {"n":690,"scrollY":[0,0],"vvOffsetTop":[0,0],"vvScale":[1.228,1.228],"banTop":[0,0],"banH":[71,71],"innerH":[566,566],"vvH":[566,566]}
+[801.5s] balayage caisse-rapide-bas w3c-touch {"n":526,"scrollY":[0,0],"vvOffsetTop":[0,0],"vvScale":[1.228,1.228],"banTop":[0,0],"banH":[71,71],"innerH":[566,566],"vvH":[566,566]}
+[809.9s] balayage caisse-rapide-bas2 w3c-touch {"n":482,"scrollY":[0,0],"vvOffsetTop":[0,0],"vvScale":[1.228,1.228],"banTop":[0,0],"banH":[71,71],"innerH":[566,566],"vvH":[566,566]}
+[817.9s] >> caisse_correctif
+[836.0s] balayage correctif-lent-haut w3c-touch {"n":290,"scrollY":[0,0],"vvOffsetTop":[0,0],"vvScale":[1.228,1.228],"banTop":[0,0],"banH":[71,71],"innerH":[566,566],"vvH":[566,566]}
+[842.1s] balayage correctif-rapide-haut w3c-touch {"n":336,"scrollY":[0,0],"vvOffsetTop":[0,0],"vvScale":[1.228,1.228],"banTop":[0,0],"banH":[71,71],"innerH":[566,566],"vvH":[566,566]}
+[848.2s] balayage correctif-rapide-bas w3c-touch {"n":350,"scrollY":[0,0],"vvOffsetTop":[0,0],"vvScale":[1.228,1.228],"banTop":[0,0],"banH":[71,71],"innerH":[566,566],"vvH":[566,566]}
+[855.8s] balayage correctif-rapide-bas2 w3c-touch {"n":419,"scrollY":[0,0],"vvOffsetTop":[0,0],"vvScale":[1.228,1.228],"banTop":[0,0],"banH":[71,71],"innerH":[566,566],"vvH":[566,566]}
+[856.8s] >> autre_produit
+[896.9s] balayage autre_produit-rapide-haut w3c-touch {"n":801,"scrollY":[0,941],"vvOffsetTop":[0,0],"vvScale":[1.228,1.228],"banTop":null,"banH":null,"innerH":[566,598],"vvH":[566,598]}
+[902.4s] balayage autre_produit-rapide-bas w3c-touch {"n":275,"scrollY":[-5,941],"vvOffsetTop":[-5,0],"vvScale":[1.228,1.228],"banTop":null,"banH":null,"innerH":[566,598],"vvH":[566,598]}
+[902.5s] >> autre_accueil
+[928.5s] balayage autre_accueil-rapide-haut w3c-touch {"n":731,"scrollY":[0,986],"vvOffsetTop":[0,0],"vvScale":[1.228,1.228],"banTop":null,"banH":null,"innerH":[566,598],"vvH":[566,598]}
+[935.3s] balayage autre_accueil-rapide-bas w3c-touch {"n":345,"scrollY":[6,986],"vvOffsetTop":[0,0],"vvScale":[1.228,1.228],"banTop":null,"banH":null,"innerH":[566,598],"vvH":[566,598]}
+[936.8s] fin
+total 83648
+drwxr-xr-x  79 runner  staff      2528 Dec  2 13:10 .
+drwxr-xr-x   4 runner  staff       128 Dec  2 12:53 ..
+-rw-r--r--   1 runner  staff    274698 Dec  2 13:10 accueil.png
+-rw-r--r--   1 runner  staff     39693 Dec  2 13:10 appium-extrait.txt
+-rw-r--r--   1 runner  staff    265796 Dec  2 13:10 autre_accueil-rapide-bas-0150ms.png
+-rw-r--r--   1 runner  staff    264048 Dec  2 13:10 autre_accueil-rapide-bas-0500ms.png
+-rw-r--r--   1 runner  staff    255041 Dec  2 13:10 autre_accueil-rapide-bas-1100ms.png
+-rw-r--r--   1 runner  staff    252754 Dec  2 13:10 autre_accueil-rapide-bas-2200ms.png
+-rw-r--r--   1 runner  staff    247029 Dec  2 13:10 autre_accueil-rapide-haut-0150ms.png
+-rw-r--r--   1 runner  staff    176485 Dec  2 13:10 autre_accueil-rapide-haut-0500ms.png
+-rw-r--r--   1 runner  staff    176485 Dec  2 13:10 autre_accueil-rapide-haut-1100ms.png
+-rw-r--r--   1 runner  staff    173233 Dec  2 13:10 autre_accueil-rapide-haut-2200ms.png
+-rw-r--r--   1 runner  staff    247029 Dec  2 13:10 autre_accueil.png
+-rw-r--r--   1 runner  staff    279937 Dec  2 13:10 autre_produit-rapide-bas-0150ms.png
+-rw-r--r--   1 runner  staff    279937 Dec  2 13:10 autre_produit-rapide-bas-0500ms.png
+-rw-r--r--   1 runner  staff    279937 Dec  2 13:10 autre_produit-rapide-bas-1100ms.png
+-rw-r--r--   1 runner  staff    279937 Dec  2 13:10 autre_produit-rapide-bas-2200ms.png
+-rw-r--r--   1 runner  staff    234397 Dec  2 13:10 autre_produit-rapide-haut-0150ms.png
+-rw-r--r--   1 runner  staff    231138 Dec  2 13:10 autre_produit-rapide-haut-0500ms.png
+-rw-r--r--   1 runner  staff    234397 Dec  2 13:10 autre_produit-rapide-haut-1100ms.png
+-rw-r--r--   1 runner  staff    234397 Dec  2 13:10 autre_produit-rapide-haut-2200ms.png
+-rw-r--r--   1 runner  staff    275644 Dec  2 13:10 autre_produit.png
+-rw-r--r--@  1 runner  staff     86470 Dec  2 13:06 caisse-chargement.mp4
+-rw-r--r--@  1 runner  staff  10560613 Dec  2 13:09 caisse-correctif.mp4
+-rw-r--r--@  1 runner  staff  18095568 Dec  2 13:08 caisse-defilement.mp4
+-rw-r--r--   1 runner  staff    106709 Dec  2 13:10 caisse-lent-bas-0150ms.png
+-rw-r--r--   1 runner  staff    106709 Dec  2 13:10 caisse-lent-bas-0500ms.png
+-rw-r--r--   1 runner  staff    106709 Dec  2 13:10 caisse-lent-bas-1100ms.png
+-rw-r--r--   1 runner  staff    106709 Dec  2 13:10 caisse-lent-bas-2200ms.png
+-rw-r--r--   1 runner  staff    185529 Dec  2 13:10 caisse-lent-haut-0150ms.png
+-rw-r--r--   1 runner  staff    185529 Dec  2 13:10 caisse-lent-haut-0500ms.png
+-rw-r--r--   1 runner  staff    185529 Dec  2 13:10 caisse-lent-haut-1100ms.png
+-rw-r--r--   1 runner  staff    185529 Dec  2 13:10 caisse-lent-haut-2200ms.png
+-rw-r--r--   1 runner  staff    132871 Dec  2 13:10 caisse-rapide-bas-0150ms.png
+-rw-r--r--   1 runner  staff    132816 Dec  2 13:10 caisse-rapide-bas-0500ms.png
+-rw-r--r--   1 runner  staff    132850 Dec  2 13:10 caisse-rapide-bas-1100ms.png
+-rw-r--r--   1 runner  staff    132850 Dec  2 13:10 caisse-rapide-bas-2200ms.png
+-rw-r--r--   1 runner  staff     97003 Dec  2 13:10 caisse-rapide-bas2-0150ms.png
+-rw-r--r--   1 runner  staff    109376 Dec  2 13:10 caisse-rapide-bas2-0500ms.png
+-rw-r--r--   1 runner  staff    105935 Dec  2 13:10 caisse-rapide-bas2-1100ms.png
+-rw-r--r--   1 runner  staff    107076 Dec  2 13:10 caisse-rapide-bas2-2200ms.png
+-rw-r--r--   1 runner  staff    138155 Dec  2 13:10 caisse-rapide-haut-0150ms.png
+-rw-r--r--   1 runner  staff    133075 Dec  2 13:10 caisse-rapide-haut-0500ms.png
+-rw-r--r--   1 runner  staff    133351 Dec  2 13:10 caisse-rapide-haut-1100ms.png
+-rw-r--r--   1 runner  staff    133351 Dec  2 13:10 caisse-rapide-haut-2200ms.png
+-rw-r--r--   1 runner  staff    101841 Dec  2 13:10 caisse-rapide-haut2-0150ms.png
+-rw-r--r--   1 runner  staff    101841 Dec  2 13:10 caisse-rapide-haut2-0500ms.png
+-rw-r--r--   1 runner  staff    101841 Dec  2 13:10 caisse-rapide-haut2-1100ms.png
+-rw-r--r--   1 runner  staff    101841 Dec  2 13:10 caisse-rapide-haut2-2200ms.png
+-rw-r--r--   1 runner  staff    185529 Dec  2 13:10 caisse-stable.png
+-rw-r--r--   1 runner  staff    185658 Dec  2 13:10 caisse-t0000ms.png
+-rw-r--r--   1 runner  staff    185658 Dec  2 13:10 caisse-t0500ms.png
+-rw-r--r--   1 runner  staff    185658 Dec  2 13:10 caisse-t1000ms.png
+-rw-r--r--   1 runner  staff    185658 Dec  2 13:10 caisse-t1500ms.png
+-rw-r--r--   1 runner  staff    185658 Dec  2 13:10 caisse-t2000ms.png
+-rw-r--r--   1 runner  staff    185658 Dec  2 13:10 caisse-t3000ms.png
+-rw-r--r--   1 runner  staff    185658 Dec  2 13:10 caisse-t5000ms.png
+-rw-r--r--   1 runner  staff    185658 Dec  2 13:10 caisse-t8000ms.png
+-rw-r--r--   1 runner  staff     94725 Dec  2 13:10 correctif-lent-haut-0150ms.png
+-rw-r--r--   1 runner  staff     94725 Dec  2 13:10 correctif-lent-haut-0500ms.png
+-rw-r--r--   1 runner  staff     94725 Dec  2 13:10 correctif-lent-haut-1100ms.png
+-rw-r--r--   1 runner  staff     94567 Dec  2 13:10 correctif-lent-haut-2200ms.png
+-rw-r--r--   1 runner  staff    106878 Dec  2 13:10 correctif-pose.png
+-rw-r--r--   1 runner  staff     87269 Dec  2 13:10 correctif-rapide-bas-0150ms.png
+-rw-r--r--   1 runner  staff     87748 Dec  2 13:10 correctif-rapide-bas-0500ms.png
+-rw-r--r--   1 runner  staff     94725 Dec  2 13:10 correctif-rapide-bas-1100ms.png
+-rw-r--r--   1 runner  staff     94725 Dec  2 13:10 correctif-rapide-bas-2200ms.png
+-rw-r--r--   1 runner  staff    106736 Dec  2 13:10 correctif-rapide-bas2-0150ms.png
+-rw-r--r--   1 runner  staff    106736 Dec  2 13:10 correctif-rapide-bas2-0500ms.png
+-rw-r--r--   1 runner  staff    106736 Dec  2 13:10 correctif-rapide-bas2-1100ms.png
+-rw-r--r--   1 runner  staff    106736 Dec  2 13:10 correctif-rapide-bas2-2200ms.png
+-rw-r--r--   1 runner  staff     91291 Dec  2 13:10 correctif-rapide-haut-0150ms.png
+-rw-r--r--   1 runner  staff     91291 Dec  2 13:10 correctif-rapide-haut-0500ms.png
+-rw-r--r--   1 runner  staff     91315 Dec  2 13:10 correctif-rapide-haut-1100ms.png
+-rw-r--r--   1 runner  staff     91291 Dec  2 13:10 correctif-rapide-haut-2200ms.png
+-rw-r--r--   1 runner  staff      9380 Dec  2 13:10 log.txt
+-rw-r--r--   1 runner  staff    198957 Dec  2 13:10 panier.png
+-rw-r--r--   1 runner  staff    314188 Dec  2 13:10 produit.png
+-rw-r--r--   1 runner  staff    335199 Dec  2 13:10 resultats.json
+ 41M	.
