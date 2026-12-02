@@ -1,0 +1,114 @@
+== inventaire 12:41:04
+ProductName:		macOS
+ProductVersion:		15.8.2
+BuildVersion:		24H232
+Xcode 16.4
+Build version 16F6
+== Runtimes ==
+iOS 18.5 (18.5 - 22F77) - com.apple.CoreSimulator.SimRuntime.iOS-18-5
+iOS 18.6 (18.6 - 22G86) - com.apple.CoreSimulator.SimRuntime.iOS-18-6
+iOS 26.0 (26.0.1 - 23A8464) - com.apple.CoreSimulator.SimRuntime.iOS-26-0
+iOS 26.1 (26.1 - 23B86) - com.apple.CoreSimulator.SimRuntime.iOS-26-1
+iOS 26.2 (26.2 - 23C54) - com.apple.CoreSimulator.SimRuntime.iOS-26-2
+tvOS 18.5 (18.5 - 22L572) - com.apple.CoreSimulator.SimRuntime.tvOS-18-5
+tvOS 26.1 (26.1 - 23J579) - com.apple.CoreSimulator.SimRuntime.tvOS-26-1
+tvOS 26.2 (26.2 - 23K51) - com.apple.CoreSimulator.SimRuntime.tvOS-26-2
+watchOS 11.5 (11.5 - 22T572) - com.apple.CoreSimulator.SimRuntime.watchOS-11-5
+watchOS 26.1 (26.1 - 23S36) - com.apple.CoreSimulator.SimRuntime.watchOS-26-1
+watchOS 26.2 (26.2 - 23S303) - com.apple.CoreSimulator.SimRuntime.watchOS-26-2
+visionOS 2.3 (2.3 - 22N895) - com.apple.CoreSimulator.SimRuntime.xrOS-2-3
+visionOS 2.4 (2.4 - 22O237) - com.apple.CoreSimulator.SimRuntime.xrOS-2-4
+visionOS 2.5 (2.5 - 22O473) - com.apple.CoreSimulator.SimRuntime.xrOS-2-5
+visionOS 26.1 (26.1 - 23N47) - com.apple.CoreSimulator.SimRuntime.xrOS-26-1
+visionOS 26.2 (26.2 - 23N301) - com.apple.CoreSimulator.SimRuntime.xrOS-26-2
+    iPhone 16 Pro (0C95D7BB-B55C-4EE0-ACB9-8616BB736183) (Shutdown) 
+    iPhone 16 Pro Max (A0B108A0-F23E-4C6A-85E2-D023C832F0D2) (Shutdown) 
+    iPhone 16e (B2178D2A-3501-491D-9110-87AF6AAEB69B) (Shutdown) 
+    iPhone 16 (E60E0F56-3267-4D04-A12E-6645AD9F21FC) (Shutdown) 
+    iPhone 16 Plus (78191A4E-2972-4330-B231-2B3A23EF11C6) (Shutdown) 
+    iPhone SE (3rd generation) (C59E15B8-453D-41C9-920C-F7243CE13AD7) (Shutdown) 
+    iPhone 16 Pro (8B3A7E70-F8D8-4B70-BE38-9A8CF246C44B) (Shutdown) 
+    iPhone 16 Pro Max (D8F824F6-9B2F-4B6D-8FD5-DC6C38403570) (Shutdown) 
+    iPhone 16e (F526E3EE-23B1-47AC-ACCF-2DC09C8CE86C) (Shutdown) 
+    iPhone 16 (BEC21AC1-C5D2-4D3D-9E2D-4CE9FAC98ED2) (Shutdown) 
+    iPhone 16 Plus (985BA952-F5AE-4AC2-BDDB-D0E704C0AB3C) (Shutdown) 
+    iPhone SE (3rd generation) (2816AFA0-03A5-4B98-AE3E-D0601D6DF9CF) (Shutdown) 
+    iPhone 17 Pro (DABFC2CD-4A35-4ECA-B5ED-C2C2289034AF) (Shutdown) 
+    iPhone 17 Pro Max (4A6D9F77-7F5C-4DA0-A0F0-57798F2F61DE) (Shutdown) 
+    iPhone Air (650C2EF2-7A8C-4247-9557-C23B3E512624) (Shutdown) 
+    iPhone 17 (FC8E814A-F1EB-431A-8DDB-7C312184219F) (Shutdown) 
+    iPhone 16 Pro (DB264CB5-D349-4FB0-8D76-3CBF16325CE5) (Shutdown) 
+    iPhone 16 Pro Max (6E0F5880-F207-48DF-BA6D-E8204198DB96) (Shutdown) 
+    iPhone 16e (D1FDCB00-A98E-438F-8E78-5880B9F3DF6C) (Shutdown) 
+    iPhone 16 (17C62993-819D-4BAF-A012-D9C32873EB99) (Shutdown) 
+    iPhone 16 Plus (7681CFDA-D5D8-4695-A011-5159B5008DB9) (Shutdown) 
+    iPhone SE (3rd generation) (65557469-BFFB-4057-8853-5A491E10119E) (Shutdown) 
+    iPhone 17 Pro (DD54E28E-BC71-41CB-A549-04CDAB878B70) (Shutdown) 
+    iPhone 17 Pro Max (062AF743-100D-4D25-8A9A-94B7B61EFDBF) (Shutdown) 
+    iPhone Air (ABA0A154-387F-4749-A85D-EB73C83E4AA1) (Shutdown) 
+    iPhone 17 (12E58C3A-BC51-4515-9151-6D183D306F39) (Shutdown) 
+    iPhone 16 Pro (A8DD0102-BEA4-4D27-92E3-8693278AD3A3) (Shutdown) 
+    iPhone 16 Pro Max (0BF513B9-6855-4C8A-883A-5AA38A6AF9F9) (Shutdown) 
+    iPhone 16e (E0F3B901-3829-4982-8134-0E115100A2E2) (Shutdown) 
+    iPhone 16 (EBE21796-B48F-403F-B643-5FC5FC086549) (Shutdown) 
+    iPhone 16 Plus (66E21D18-37E7-4418-B5DC-239B2662833A) (Shutdown) 
+    iPhone SE (3rd generation) (8888F546-0AEC-4A8A-8538-BBB866D0F08A) (Shutdown) 
+    iPhone 17 Pro (40A21894-B2EA-46E8-86C3-96B6C28B749F) (Shutdown) 
+    iPhone 17 Pro Max (85B533C6-5D15-486A-BF97-1163A179744D) (Shutdown) 
+    iPhone Air (B360A9E5-054B-4216-9F0C-917BD53752FA) (Shutdown) 
+    iPhone 17 (CC50B935-E88F-4236-845E-A9A369409D57) (Shutdown) 
+    iPhone 16 Pro (7E7A621B-1D27-402C-8395-9E86FC5A14FA) (Shutdown) 
+    iPhone 16 Pro Max (383AFE6B-0670-4FE2-A83A-052AC9C5C34A) (Shutdown) 
+    iPhone 16e (D29C2212-332C-43C6-9AD2-286FFED853EB) (Shutdown) 
+    iPhone 16 (899104D2-8090-4D2F-A437-AB864F9B322B) (Shutdown) 
+    iPhone 16 Plus (8B057C87-F5F8-45AE-AC40-0E47E784D3D4) (Shutdown) 
+    iPhone SE (3rd generation) (1A85B48F-CECD-47A0-955A-506ACA3DE106) (Shutdown) 
+== installation 12:41:12
+
+added 300 packages in 12s
+3.9.1
+- Checking if 'appium-xcuitest-driver' is compatible
+⚠ The latest version of 'appium-xcuitest-driver' cannot be installed because the server version it requires (^4.0.0) does not meet the currently installed one (3.9.1). Will look for an older, compatible version of 'appium-xcuitest-driver'.
+✔ Checking if 'appium-xcuitest-driver' is compatible
+- Looking for latest compatible version of 'appium-xcuitest-driver'
+✔ Looking for latest compatible version of 'appium-xcuitest-driver'
+ℹ Found version 12.22.8 as the latest compatible version of 'appium-xcuitest-driver'
+- Installing 'xcuitest@12.22.8'
+✔ Installing 'xcuitest@12.22.8'
+- Validating 'xcuitest@12.22.8'
+✔ Validating 'xcuitest@12.22.8'
+ℹ Driver xcuitest@12.22.8 successfully installed
+- automationName: XCUITest
+- platformNames: ["iOS","tvOS","watchOS"]
+- Listing installed drivers (rerun with --verbose for more info)
+✔ Listing installed drivers (rerun with --verbose for more info)
+- xcuitest@12.22.8 [installed (npm)]
+npm warn deprecated whatwg-encoding@3.1.1: Use @exodus/bytes instead for a more spec-conformant and faster implementation
+npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+
+added 239 packages in 7s
+== appium 12:41:43
+[1.9s] appareil {"nom":"iPhone 16","udid":"899104D2-8090-4D2F-A437-AB864F9B322B","ios":"26.2"}
+[98.2s] simulateur démarré
+2026-12-02T12:47:11.612Z ERROR webdriver: WebDriverError: Device '899104D2-8090-4D2F-A437-AB864F9B322B' did not finish booting within 120000ms when running "http://127.0.0.1:4723/session" with method "POST"
+2026-12-02T12:47:11.635Z ERROR webdriver: unknown error: WebDriverError: Device '899104D2-8090-4D2F-A437-AB864F9B322B' did not finish booting within 120000ms when running "http://127.0.0.1:4723/session" with method "POST"
+    at FetchRequest._request (file:///Users/runner/work/ios-safari-lab/ios-safari-lab/lab/node_modules/webdriver/build/node.js:2338:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async startWebDriverSession (file:///Users/runner/work/ios-safari-lab/ios-safari-lab/lab/node_modules/webdriver/build/node.js:1396:16)
+    at async _WebDriver.newSession (file:///Users/runner/work/ios-safari-lab/ios-safari-lab/lab/node_modules/webdriver/build/node.js:1825:41)
+    at async remote (file:///Users/runner/work/ios-safari-lab/ios-safari-lab/lab/node_modules/webdriverio/build/node.js:11252:20)
+    at async file:///Users/runner/work/ios-safari-lab/ios-safari-lab/lab/run.mjs:147:7
+[327.5s] ERREUR GLOBALE Error: WebDriverError: Device '899104D2-8090-4D2F-A437-AB864F9B322B' did not finish booting within 120000ms when running "http://127.0.0.1:4723/session" with method "POST"
+    at startWebDriverSession (file:///Users/runner/work/ios-safari-lab/ios-safari-lab/lab/node_modules/webdriver/build/node.js:1400:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async _WebDriver.newSession (file:///Users/runner/work/ios-safari-lab/ios-safari-lab/lab/node_modules/webdriver/build/node.js:1825:41)
+    at async remote (file:///Users/runner/work/ios-safari-lab/ios-safari-lab/lab/node_modules/webdriverio/build/node.js:11252:20)
+    at async file:///Users/runner/work/ios-safari-lab/ios-safari-lab/lab/run.mjs:147:7
+[327.5s] fin
+total 64
+drwxr-xr-x  5 runner  staff    160 Dec  2 12:47 .
+drwxr-xr-x  3 runner  staff     96 Dec  2 12:41 ..
+-rw-r--r--  1 runner  staff  18406 Dec  2 12:47 appium-extrait.txt
+-rw-r--r--  1 runner  staff   7819 Dec  2 12:47 log.txt
+-rw-r--r--  1 runner  staff    994 Dec  2 12:47 resultats.json
+ 32K	.

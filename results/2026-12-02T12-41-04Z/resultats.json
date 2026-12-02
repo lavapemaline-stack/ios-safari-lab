@@ -1,0 +1,12 @@
+{
+ "debut": "2026-12-02T12:41:44.129Z",
+ "etapes": [],
+ "appareil": {
+  "nom": "iPhone 16",
+  "udid": "899104D2-8090-4D2F-A437-AB864F9B322B",
+  "ios": "26.2"
+ },
+ "erreurGlobale": "Error: WebDriverError: Device '899104D2-8090-4D2F-A437-AB864F9B322B' did not finish booting within 120000ms when running \"http://127.0.0.1:4723/session\" with method \"POST\"\n    at startWebDriverSession (file:///Users/runner/work/ios-safari-lab/ios-safari-lab/lab/node_modules/webdriver/build/node.js:1400:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async _WebDriver.newSession (file:///Users/runner/work/ios-safari-lab/ios-safari-lab/lab/node_modules/webdriver/build/node.js:1825:41)\n    at async remote (file:///Users/runner/work/ios-safari-lab/ios-safari-lab/lab/node_modules/webdriverio/build/node.js:11252:20)\n    at async file:///Users/runner/work/ios-safari-lab/ios-safari-lab/lab/run.mjs:147:7",
+ "fin": "2026-12-02T12:47:11.661Z",
+ "dureeS": 328
+}
